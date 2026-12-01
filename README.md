@@ -169,6 +169,15 @@ is khaki. Errors are told apart by bold and underline.
 
 ## COSMIC Desktop
 
+**Theme pack (COSMIC 1.12 or later):** download
+[Noir.zip](https://github.com/atraxsrc/cosmic-noir-theme/releases/latest/download/Noir.zip),
+then Settings → Desktop → Appearance → **Import** and pick it. One file
+sets the theme, wallpaper and fonts, and adds Noir to the Dark themes there.
+Icons still come from `./icons/install.sh` (see Icons below), and the
+terminals, apps and cursor from their own sections.
+
+Without the pack:
+
 Settings → Desktop → Appearance → **Dark** → **Import** → `cosmic/Noir.ron`
 
 Or from a terminal in this folder, which takes the whole file:
